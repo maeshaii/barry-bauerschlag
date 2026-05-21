@@ -34,30 +34,43 @@ const BookDetails = () => {
         {/* MAIN GRID */}
         <div className="grid lg:grid-cols-2 gap-14 items-start">
           {/* LEFT: BOOK CARD */}
-          <div className="flex justify-center">
-            <div className="bg-[#fffaf2] rounded-2xl shadow-xl border border-[#D4B26A] p-6 w-full max-w-md">
-              <img
-                src={coverImage}
-                alt="Book Cover"
-                className="w-full h-auto max-h-[420px] object-contain rounded-xl border-4 border-[#B8860B]" // gold border
-              />
+{/* LEFT: BOOK CARD */}
+<div className="flex flex-col justify-center items-center">
+  <div className="bg-[#fffaf2] rounded-2xl shadow-xl border border-[#D4B26A] p-6 w-full max-w-md mb-6">
+    <img
+      src={coverImage}
+      alt="Book Cover"
+      className="w-full h-auto max-h-[420px] object-contain rounded-xl border-4 border-[#B8860B]" // gold border
+    />
 
-              <div className="text-center mt-6 space-y-2">
-                <p className="font-semibold text-[#500000]">Aggie Spirit 101</p>
-                <p className="text-[#5C3D00] text-sm">by Barry Bauerschlag</p>
+    <div className="text-center mt-6 space-y-2">
+      <p className="font-semibold text-[#500000]">Aggie Spirit 101</p>
+      <p className="text-[#5C3D00] text-sm">by Barry Bauerschlag</p>
 
-                <div className="flex justify-center gap-1 mt-2">
-                  {[...Array(5)].map((_, i) => (
-                    <FaStar key={i} className="text-[#B8860B]" size={14} />
-                  ))}
-                </div>
+      <div className="flex justify-center gap-1 mt-2">
+        {[...Array(5)].map((_, i) => (
+          <FaStar key={i} className="text-[#B8860B]" size={14} />
+        ))}
+      </div>
 
-                <p className="text-xs text-[#5C3D00] font-medium mt-2">
-                  Explore Aggie traditions, values, and the fruits of Christian faith
-                </p>
-              </div>
-            </div>
-          </div>
+      <p className="text-xs text-[#5C3D00] font-medium mt-2">
+        Explore Aggie traditions, values, and the fruits of Christian faith
+      </p>
+    </div>
+  </div>
+
+  {/* Embedded YouTube Video with gold border */}
+  <div className="w-full max-w-md rounded-2xl overflow-hidden shadow-lg border-4 border-[#B8860B]">
+    <iframe
+      className="w-full h-64 md:h-80"
+      src="https://www.youtube.com/embed/A7tQ7eAjx_Y"
+      title="Aggie Spirit Video"
+      frameBorder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+    ></iframe>
+  </div>
+</div>
 
           {/* RIGHT: CONTENT */}
           <div className="space-y-6">
