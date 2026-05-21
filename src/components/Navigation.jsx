@@ -8,7 +8,6 @@ const Navigation = () => {
   const navItems = [
     { name: "HOME", href: "#home", id: "home" },
     { name: "BOOKS", href: "#books", id: "books" },
-    { name: "FEATURED WORKS", href: "#featured-works", id: "featured-works" },
     { name: "ABOUT", href: "#about", id: "about" },
     { name: "REVIEWS", href: "#reviews", id: "reviews" },
     { name: "CONTACT", href: "#contact", id: "contact" },
@@ -67,7 +66,7 @@ const Navigation = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-[#173452] shadow-md border-t-[6px] border-[#3b1f16]">
+    <nav className="fixed top-0 left-0 w-full z-50 bg-[#500000] shadow-md border-t-[6px] border-[#3b1f16]">
       
       <div className="container-custom mx-auto px-6 flex items-center justify-between h-[86px] relative">
         
@@ -77,31 +76,11 @@ const Navigation = () => {
           onClick={(e) => handleClick(e, "#home", "home")}
           className="flex items-center gap-5"
         >
-        <div className="relative w-[90px] h-[100px] bg-[#F5E6D3] shadow-lg flex items-center justify-center -mb-7">
-          
-          <div className="relative w-[60px] h-[60px] flex items-center justify-center">
-            
-            <span className="absolute text-[#7b6337] font-serif text-5xl font-bold leading-none z-10 -translate-x-[8px] -translate-y-[10px]">
-              D
-            </span>
-
-            <span className="absolute text-[#7b6337] font-serif text-5xl font-bold leading-none opacity-90 translate-x-[10px] translate-y-[8px]">
-              M
-            </span>
-
-          </div>
-
-          <div className="absolute bottom-[-18px] left-0 w-0 h-0 border-l-[45px] border-r-[45px] border-t-[18px] border-l-transparent border-r-transparent border-t-[#F5E6D3]"></div>
-
-        </div>
 
           <div className="hidden sm:block">
             <h1 className="text-[#F5E6D3] text-lg md:text-xl font-bold tracking-wide">
-              DENNIS MATHER, TH.D.
+              BARRY BAUERSCHLAG
             </h1>
-            <p className="text-[#F5E6D3]/80 text-sm">
-              - Author &amp; Theologian
-            </p>
           </div>
         </a>
 

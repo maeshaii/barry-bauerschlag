@@ -10,7 +10,7 @@ import coverImage from "../assets/bip.webp";
 
 const books = [
   {
-    title: "Biblical Prophecy",
+    title: "Aggie Spirit 101 ",
     subtitle: "A focused study of prophecy and future biblical events.",
     image: coverImage,
   },

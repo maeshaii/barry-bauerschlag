@@ -12,8 +12,9 @@ const Newsletter = () => {
   return (
     <section
       id="reviews"
-      className="py-24 relative overflow-hidden bg-[#fffafa]"
+      className="py-24 relative overflow-hidden bg-[#F5E6D3]"
     >
+      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(#B8860B_1px,transparent_1px)] [background-size:18px_18px]"></div>
 
       <div className="container-custom mx-auto text-center relative z-10">
 
@@ -42,24 +43,24 @@ const Newsletter = () => {
 
           {[
             {
-              quote:"This is one of the few books on Christianity that I keep handy at all times to quote from. The events listed and the information about Christ provided by the author can be narrated and spread as a message with your eyes closed.",
-              name: "Tara Preston",
+              quote:"The novel composes of numerous chapters pertaining to the cultures of the aggie mindset, and after every chapter, the book asks several questions to the readers regarding the chapter that was just finished, this element to the content of the novel acts as a test to see what the reader has learned from their time reading through each chapter, which makes this novel excellent for a bible study or even a normal book club topic.",
+              name: "Ibitoye",
              
             },
             {
-              quote:"I am a big fan of Dennis Mather. Both his previous books in the series were quite enlightening and thought provoking and this one does equal justice to the author’s knowledge and beliefs.",
-              name: "Heidy Jennings",
+              quote:"Aggie traditions can become quite confusing for those who never heard of its culture before, this book not only goes into great details of aggie practices and culture but it also comprises religious lessons straight from the pages of the bible, allowing newcomers to learn the grace of God while understanding the ethics of aggie practices in schools within Texas.",
+              name: "Okwus",
              
             },
             {
-              quote:"A wonderful compilation of matter, teachings, quotes, etc to encourage and comfort Christians to continue on the right path for a place promised to them by God.",
-              name: "Mark Robin",
+              quote:"If you were ever under the impression that Christian teachings and aggie traditions are like oil and water then you are sorely mistaken as the fact of the matter is that aggie traditions take great inspiration from Christian teachings in order to instill a core set of values for students to follow even after they graduated from the academy. This book is very informative and an interesting way to learn new traditions that have core values focused on Christian teachings.",
+              name: "Helen",
              
             },
           ].map((review, index) => (
             <div
               key={index}
-              className="bg-gradient-to-b from-[#05070d] via-[#061a2b] to-[#0b2a4a]
+              className="bg-gradient-to-b from-[#05070d] via-[#061a2b] to-[#500000]
               p-7 rounded-2xl shadow-2xl border border-[#b8860b] text-left relative overflow-hidden"
             >
 
@@ -112,7 +113,7 @@ const Newsletter = () => {
 
         {/* BOTTOM RATING */}
         <div
-          className="mt-10 bg-gradient-to-r from-[#061a2b] to-[#0b2a4a]
+          className="mt-10 bg-gradient-to-r from-[#500000] to-[#500000]
           px-6 py-4 rounded-xl inline-flex items-center gap-3
           shadow-2xl border border-[#b8860b]"
         >

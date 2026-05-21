@@ -13,7 +13,6 @@ const Layout = () => {
       <Navigation />
       <Hero />
       <BookDetails />
-      <FeaturedWorks/>
       <About />
       <Newsletter />
       <Footer />
