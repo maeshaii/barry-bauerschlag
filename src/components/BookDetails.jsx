@@ -60,7 +60,7 @@ const BookDetails = () => {
   </div>
 
   {/* Embedded YouTube Video with gold border */}
-  <div className="w-full max-w-md rounded-2xl overflow-hidden shadow-lg border-4 border-[#B8860B]">
+  <div className="w-full max-w-md rounded-2xl overflow-hidden shadow-lg border-3 border-[#B8860B]">
     <iframe
       className="w-full h-64 md:h-80"
       src="https://www.youtube.com/embed/A7tQ7eAjx_Y"
